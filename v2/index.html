@@ -1,0 +1,38 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Signorelli · preview</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Yanone+Kaffeesatz:wght@400;600&family=Lato:wght@400;700&display=swap">
+<style>:root{--bg:#FAF7F0;--ink:#22424F;--line:#E3D8C2;--accent:#A9532F;--bad:#B23B3B;--card:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#13232A;--ink:#EDE6D6;--line:#2E4650;--accent:#E39A72;--bad:#E57373;--card:#1A2E36}}
+*{box-sizing:border-box}body{background:var(--bg);color:var(--ink);font:16px Lato,Arial,sans-serif;margin:0}
+.w{max-width:440px;margin:8vh auto;padding:0 16px;display:flex;flex-direction:column;gap:12px}
+.b{font:600 14px 'Yanone Kaffeesatz',sans-serif;letter-spacing:4px;text-transform:uppercase;color:var(--accent)}
+h1{font:400 40px 'Yanone Kaffeesatz',sans-serif;text-transform:uppercase;margin:0}
+.who{display:grid;gap:10px}.who button{text-align:left;background:var(--card);color:var(--ink);border:2px solid var(--line);border-radius:12px;padding:14px 16px;cursor:pointer;font:inherit}
+.who button b{display:block;font:400 26px 'Yanone Kaffeesatz',sans-serif;text-transform:uppercase}.who button span{font-size:14px;opacity:.8}
+.who button:hover,.who button:focus{border-color:var(--accent)}
+input{font:700 20px Lato,sans-serif;letter-spacing:3px;text-transform:uppercase;padding:12px;border:2px solid var(--line);border-radius:10px;background:transparent;color:var(--ink)}
+.go{font:600 18px 'Yanone Kaffeesatz',sans-serif;letter-spacing:2px;text-transform:uppercase;background:var(--accent);color:#fff;border:0;border-radius:10px;min-height:48px;cursor:pointer}
+.e{color:var(--bad);font-weight:700;min-height:1.2em}.n{font-size:13px;opacity:.75}a{color:inherit}</style></head><body><div class="w" id="w"></div>
+<script>
+(()=>{const V={"owner": ["zEkVca+jcHQpCm2K5Jd1yQ==", "q2+IvQOFVZtddPbW", "/xtvpBu/k2MfxCMvDL2+jTTP/F3ykFSDnc69D1rwRNhqKpJonI9qTiXP2NpGzjDkSSPgwd0VfnjrrPEX681oLHOmSFzhceTkaVbvevGA8o1XIK/UVeVYa25v7nx0jwIjFJFj"], "manager": ["jj4CM+Yj+rqkkOWPSryQUg==", "JKjBoJSmnn2DarLG", "69/nBRh7NvKD7xIbLjcbVVM7RrnVIiM+3Ct8Ky3WfwCdt0cO7KraHJIB1nBKryWnHHY7nNEvZWjdJVsWbgUcEcB11rTaLMsg2PSd2zAB2FoO1f4ibaqy/5K7hU5YhQUsnahh"], "kitchen": ["g2HwdHbw7tNGR4o8u8KoXQ==", "BgOO/qDeBLsi+VrN", "b+jEKDYXPtx1qExWqyeO7+/vmJOk4U5UV0WPeWGJdtwulzcibfdyRbSKC0V+4aStstlKv+P3kkqMLcqwEE+7H/ITeq4GjFPiZRmzJ9UGIEW2FamNi93Y9nytFZH3W+fw+mqs9opIBdiS"], "shop:SC": ["c5Mh0gm+yP3awTZ2NWhN1w==", "X4BK+ur27JbHCmMA", "7VRs8bM1pHr14B2PZcA0+YXOhr0YDV3IO8Q2vf8LdTzVRXV9ft5kUbZ5cnb/A4rJ8IAH2WSUhQX11FT+ZPn3CromwRju01FlFcUSDgocmUonfaWXvdaOEP3im62yUbGgoaaR224="], "shop:EV": ["reluIrpiGN6hFP2oHVEEQA==", "TNPLRjMtP5+f2eWW", "JrCXJW0kcGLAN8f10mRcC2u1y34OdDrOpKNNm0vzyUiT0VY5wai5H8nKthzF5+811Cg1p4ZTRdbdfX4JvY/n7WlxXXK8aTNGTKsOMxdOeujba5k8XqHsrzGIyKvZ7YrsM+qkUks="], "shop:WW": ["WesFrp2asFfNkXzGeMtLJg==", "1PkWixdIadSJY4pa", "HGpU6RgFbCxQzC9yjjQeYwzKI5jli/MfSixe4i7+g6dIj+oPLlUXCEv1NSa2VQ1jNDslyFgXllCcOGKSFJ+Qtgr8ZWRAhSI/lZnP2sVe4oVJFZO34+BSuBfDWG/Uio7DilaFKWY="], "shop:BH": ["5mOcCnJxiyKLYLpmmNszaQ==", "j+Xp+dntf0H7cz3D", "XeV1epAg0mcBc+ek5bwlXFys/T2mb9uVzg8xCrxoDdQccVOYQ1qonq/8OBYfVAd5mK9wqhN4nwfZRBjNGlinCsrVbpmcvAMyaPu6ts63faqA/T7YH6LKv8kCHsctT3e/GnNDX7o="], "shop:CH": ["XrP1JVOxJIZQKXkwWMf1aw==", "6fHP/aPc8TbnzoUZ", "CYT7g6BcggPKDV+f4eZW4b+PK4sowImS4VPPL5prO0RVNp+JfmX5Bd1xGaMgI8xSl1Pb7ErAkzHzleOKJYCC5LltdDKpIy6UQPKA1p+HbnqkQLRSXB1i/Wi3MHC8JlQJo+H6kps="], "shop:BG": ["ttYdooTtLnY8aDFw1pNj2A==", "zOkkxuooLJ/5mF6C", "8IldRIalzJwoX4SLjQkZLHE8IiZEQ/BDHtWRWvNZ3W3MnP+0kVdlj0jApYpSMwo4oFd2dXHEVEyNBQFj1c2Qp/tNjsrRmFjNGeRfoqELs3Z2u+F6TwhrUzoRHCWN/DYQoDErlLk="], "shop:AR": ["t2gJYGOwzeeSQXGE+7PPyw==", "DpkFr3BAOlFzCHwg", "bKdSwk7CRLP2JMWoBa/kGYnnwh3L9ieYKuGxul1CA/FqncwT/I8NbgT86k9SSwfQhl9QZ/AHEW42XGpBxdVEgw1HKIpFNem/UlONO6xfzX9hr73dE20WISllHJtHvwn0brfGgzI="]};
+const W=document.getElementById('w'),b64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+const el=(t,a={},...k)=>{const e=document.createElement(t);for(const[x,y]of Object.entries(a)){if(x.startsWith('on'))e[x]=y;else e.setAttribute(x,y)}k.forEach(c=>c!=null&&e.append(c));return e};
+const WHO=[['owner','Rebecca and Elliot','Everything: money, shops, people and rota, kitchen'],['manager','Managers','Shops, people and rota, kitchen'],
+ ['shop','Shop iPad','Opens straight on your shop\'s checklists'],['kitchen','Kitchen','Opens straight on today\'s dispatch']];
+async function open_(pw,roles){pw=pw.replace(/[^A-Za-z0-9]/g,'').toUpperCase();const base=await crypto.subtle.importKey('raw',new TextEncoder().encode(pw),'PBKDF2',false,['deriveKey']);const ks={};
+ for(const r of roles){const v=V[r];if(!v)continue;try{const k=ks[v[0]]||(ks[v[0]]=await crypto.subtle.deriveKey({name:'PBKDF2',salt:b64(v[0]),iterations:600000,hash:'SHA-256'},base,{name:'AES-GCM',length:256},false,['decrypt']));
+  const h=new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:b64(v[1])},k,b64(v[2])));
+  try{sessionStorage.setItem('sgm',pw);sessionStorage.setItem('sgrole',r);sessionStorage.setItem('sgt',String(Date.now()))}catch(e){}
+  document.open();document.write(h);document.close();return}catch(e){}}throw 0}
+function step1(){W.innerHTML='';W.append(el('div',{class:'b'},'Signorelli · preview of the new layout'),el('h1',{},'Welcome'),el('div',{},'Who is logging in?'));
+ const g=el('div',{class:'who'});WHO.forEach(([k,t,d])=>g.append(el('button',{type:'button',onclick:()=>step2(k,t)},el('b',{},t),el('span',{},d))));W.append(g,
+ el('div',{class:'n'},'Same passwords as the main site. This preview runs next to it; nothing in the main site changes.'));}
+function step2(k,t){W.innerHTML='';const roles=k==='shop'?Object.keys(V).filter(r=>r.startsWith('shop:')):[k];
+ const f=el('form',{class:'w',style:'margin:0;padding:0'}),inp=el('input',{id:'p',autocomplete:'current-password',required:'',placeholder:'XXXX-XXXX-XXXX'}),e=el('div',{class:'e',id:'e',role:'alert'});
+ f.append(el('div',{class:'b'},'Signorelli'),el('h1',{},t),el('label',{for:'p'},'Password'),inp,el('button',{class:'go'},'Open'),e,el('a',{href:'#',onclick:ev=>{ev.preventDefault();step1()}},'← Someone else is logging in'));
+ f.onsubmit=async ev=>{ev.preventDefault();e.textContent='Checking…';try{await open_(inp.value,roles)}catch(x){e.textContent='That password did not work.'}};W.append(f);inp.focus();}
+if(location.search.includes('switch')){try{sessionStorage.clear()}catch(e){}history.replaceState(null,'',location.pathname)}
+const sp=(()=>{try{return sessionStorage.getItem('sgm')}catch(e){return null}})(),sr=(()=>{try{return sessionStorage.getItem('sgrole')}catch(e){return null}})();
+if(sp&&sr&&V[sr]){open_(sp,[sr]).catch(step1)}else step1();
+})();
+</script></body></html>
